@@ -69,4 +69,6 @@ See the [competition requirements matrix](docs/COMPETITION-MATRIX.md), [owner-re
 
 ## Live demo
 
-Public URL pending owner approval and deployment verification. The static build and [deployment procedure](docs/DEPLOYMENT.md) are ready. Use the local build or the owner-authorized private preview in the meantime.
+[Open the BASEERA live demo · افتح العرض الحي لبصيرة](https://thekraalamri.github.io/BASEERA/)
+
+The demo runs on GitHub Pages. Visit **Extension** and **Developers** in the demo for the Chromium extension and TypeScript SDK downloads.
