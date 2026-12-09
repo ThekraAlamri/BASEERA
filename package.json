@@ -1,0 +1,36 @@
+{
+  "name": "baseera",
+  "version": "1.0.0",
+  "description": "Bilingual accessibility suite for the web",
+  "scripts": {
+    "test": "playwright test",
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "node scripts/build-packages.mjs && vite build",
+    "preview": "vite preview",
+    "format:check": "prettier --check apps packages tests scripts *.ts *.json index.html"
+  },
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "axe-core": "^4.14.1",
+    "lucide-react": "^1.89.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/chrome": "^0.3.10",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.2",
+    "prettier": "^3.10.2",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.12"
+  }
+}

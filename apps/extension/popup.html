@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BASEERA</title>
+    <link rel="stylesheet" href="popup.css" />
+    <script type="module" src="popup.js"></script>
+  </head>
+  <body>
+    <main>
+      <div class="top">
+        <h1>
+          <img src="icons/baseera-32.png" width="32" height="32" alt="" />
+          BASEERA <small lang="ar">بصيرة</small>
+        </h1>
+        <button id="locale" type="button" lang="ar">العربية</button>
+      </div>
+      <p id="intro"></p>
+      <p id="siteState"></p>
+      <label
+        ><span id="profileLabel"></span
+        ><select id="profile"></select
+      ></label>
+      <div class="grid">
+        <label
+          ><span id="sizeLabel"></span
+          ><input id="size" type="number" min="100" max="200" step="5"
+        /></label>
+        <label
+          ><span id="lineLabel"></span
+          ><input id="line" type="number" min="1.2" max="2.5" step=".1"
+        /></label>
+        <label
+          ><span id="letterLabel"></span
+          ><input id="letter" type="number" min="0" max=".16" step=".01"
+        /></label>
+        <label
+          ><span id="wordLabel"></span
+          ><input id="word" type="number" min="0" max=".5" step=".05"
+        /></label>
+        <label
+          ><span id="fontLabel"></span
+          ><select id="font"></select
+        ></label>
+        <label
+          ><span id="paletteLabel"></span
+          ><select id="palette"></select
+        ></label>
+        <label
+          ><span id="viewLabel"></span
+          ><select id="view"></select
+        ></label>
+        <label class="check"
+          ><input type="checkbox" id="reduced" /><span id="reducedLabel"></span
+        ></label>
+      </div>
+      <div class="actions">
+        <button id="apply" class="primary"></button><button id="reset"></button
+        ><button id="disable" disabled></button>
+      </div>
+      <h2 id="voiceHeading"></h2>
+      <div class="grid">
+        <label
+          ><span id="languageLabel"></span
+          ><select id="language"></select
+        ></label>
+        <label
+          ><span id="voiceLabel"></span
+          ><select id="voice"></select
+        ></label>
+        <label
+          ><span id="rateLabel"></span
+          ><input id="rate" type="number" value="1" min=".5" max="2" step=".1"
+        /></label>
+        <label
+          ><span id="volumeLabel"></span
+          ><input id="volume" type="range" value="1" min="0" max="1" step=".05"
+        /></label>
+      </div>
+      <div class="actions">
+        <button id="read" class="primary"></button
+        ><button id="readSelection"></button><button id="pause"></button
+        ><button id="resume"></button><button id="stop"></button>
+      </div>
+      <p id="status" role="status"></p>
+    </main>
+  </body>
+</html>

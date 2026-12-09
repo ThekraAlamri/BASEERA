@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>BASEERA Voice Diagnostics | تشخيص الصوت</title>
+    <link rel="stylesheet" href="./validation.css" />
+  </head>
+  <body>
+    <main>
+      <a href="./#about">Back to BASEERA · العودة إلى بصيرة</a>
+      <h1>Voice diagnostics <span lang="ar" dir="rtl">· تشخيص الصوت</span></h1>
+      <p id="capability" role="status"></p>
+      <p>
+        The inventory includes voices advertised by the browser. Playback on
+        this page uses voices reported as local.
+      </p>
+      <p lang="ar" dir="rtl">
+        تعرض القائمة الأصوات التي يعلنها المتصفح. تُشغّل هذه الصفحة الأصوات التي
+        يعرّفها المتصفح بأنها محلية.
+      </p>
+      <details open>
+        <summary>Voice inventory · قائمة الأصوات</summary>
+        <ul id="inventory"></ul>
+      </details>
+      <label
+        >Language · اللغة
+        <select id="language">
+          <option value="en">English</option>
+          <option value="ar" lang="ar">العربية</option>
+        </select></label
+      >
+      <label
+        >Local voice · الصوت المحلي
+        <select id="voice"></select
+      ></label>
+      <label
+        >Rate · السرعة
+        <input id="rate" type="number" min=".5" max="2" step=".1" value="1"
+      /></label>
+      <label
+        >Volume · مستوى الصوت
+        <input id="volume" type="number" min="0" max="1" step=".1" value="1"
+      /></label>
+      <p id="sample"></p>
+      <div class="actions">
+        <button id="play">Play · شغّل</button
+        ><button id="pause" disabled>Pause · أوقف مؤقتًا</button>
+        <button id="resume" disabled>Resume · تابع</button
+        ><button id="stop" disabled>Stop · أوقف</button>
+      </div>
+      <p id="selected"></p>
+      <section aria-labelledby="event-heading">
+        <h2 id="event-heading">Browser events · أحداث المتصفح</h2>
+        <ol id="events" role="log"></ol>
+      </section>
+    </main>
+    <script type="module" src="./voice-diagnostics.js"></script>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+:root {
+  --font-ui: Inter, Alexandria, system-ui, sans-serif;
+  --ink: #151b35;
+  --muted: #4b5571;
+  --canvas: #f8fafc;
+  --surface: #ffffff;
+  --line: #d9dfe9;
+  --control-line: #77839b;
+  --brand: #5542cc;
+  --brand-dark: #4330a6;
+  --soft: #ede9fe;
+  --teal: #08645b;
+  --teal-soft: #e1f4ef;
+  --on-dark: #f9f7ff;
+  --on-dark-muted: #d8dcf0;
+  --focus: #8e4509;
+  --focus-dark: #ffdb85;
+  --danger: #962b35;
+  --danger-soft: #fff3f4;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --radius-sm: 0.625rem;
+  --radius: 1.125rem;
+  --radius-lg: 1.5rem;
+  --tap-size: 2.75rem;
+  --shadow-panel: 0 12px 32px #151b3512;
+  --shadow-raised: 0 16px 45px #151b3524;
+  --duration-fast: 160ms;
+}

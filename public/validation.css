@@ -1,0 +1,61 @@
+:root {
+  color-scheme: light;
+  color: #171e32;
+  background: #f8fafc;
+  font:
+    1rem/1.65 system-ui,
+    sans-serif;
+}
+body {
+  margin: 0 auto;
+  max-inline-size: 54rem;
+  padding: 1rem;
+  overflow-wrap: anywhere;
+}
+button,
+select,
+input {
+  font: inherit;
+  max-inline-size: 100%;
+}
+button,
+select {
+  min-block-size: 2.75rem;
+  padding: 0.35rem 0.65rem;
+  color: #171e32;
+  background: #fff;
+  border: 1px solid #6c7590;
+  border-radius: 0.4rem;
+}
+label {
+  display: block;
+  margin-block: 0.5rem;
+}
+a {
+  color: #392b86;
+}
+:focus-visible {
+  outline: 3px solid #673600;
+  outline-offset: 3px;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+.host-card {
+  border: 1px solid;
+  padding: 1em;
+  margin-block: 1rem;
+  background: var(--ba-bg, white);
+  color: var(--ba-ink, #141b33);
+  font-size: var(--ba-size, 100%);
+  line-height: var(--ba-line, 1.6);
+}
+.host-card h2 {
+  margin-block-start: 0;
+}
+#events {
+  max-block-size: 20rem;
+  overflow: auto;
+}

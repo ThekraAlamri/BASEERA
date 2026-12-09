@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>BASEERA SDK example</title>
+    <link rel="stylesheet" href="./validation.css" />
+  </head>
+  <body>
+    <main>
+      <button id="locale" type="button" lang="ar">العربية</button>
+      <h1 id="heading">BASEERA SDK example</h1>
+      <p id="intro">
+        Use the controls to apply and reset settings on the article.
+      </p>
+      <div class="actions">
+        <button id="apply">Apply accessible palette and larger text</button>
+        <button id="reset">Reset</button>
+      </div>
+      <p id="state" role="status"></p>
+      <article
+        id="preview"
+        class="host-card"
+        style="--ba-bg: #f1f4ff; --ba-size: 100% !important"
+        data-baseera-view="host"
+        data-host-configuration="unchanged"
+      >
+        <h2 id="sample">Explore Muttrah</h2>
+        <p id="description">
+          Walk along the waterfront, explore the market, or learn about the
+          city’s historic harbor.
+        </p>
+      </article>
+      <p><a id="back" href="./#developers">Back to Developer Hub</a></p>
+    </main>
+    <script type="module" src="./sdk-example.js"></script>
+  </body>
+</html>

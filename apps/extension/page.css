@@ -1,0 +1,68 @@
+html[data-baseera-palette] {
+  font-size: var(--ba-size, 100%) !important;
+}
+html[data-baseera-palette] body {
+  font-family: var(--ba-font, inherit) !important;
+}
+html[data-baseera-palette]
+  :is(p, li, label, td, th, blockquote, button, input, select, textarea) {
+  line-height: var(--ba-line) !important;
+  letter-spacing: var(--ba-letter) !important;
+  word-spacing: var(--ba-word) !important;
+  font-family: var(--ba-font) !important;
+  overflow-wrap: anywhere !important;
+}
+html[data-baseera-palette]:not([data-baseera-palette="default"])
+  :is(
+    body,
+    main,
+    article,
+    section,
+    header,
+    footer,
+    nav,
+    aside,
+    div,
+    p,
+    span,
+    li,
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    button,
+    input,
+    select,
+    textarea,
+    th,
+    td,
+    label
+  ) {
+  background-color: var(--ba-bg) !important;
+  color: var(--ba-ink) !important;
+}
+html[data-baseera-palette]:not([data-baseera-palette="default"]) a {
+  color: var(--ba-accent) !important;
+  text-decoration: underline !important;
+}
+html[data-baseera-palette="mono"] :is(img, video, svg) {
+  filter: grayscale(1) !important;
+}
+html[data-baseera-view="reading"] :is(article, main, [role="main"]),
+html[data-baseera-view="focus"] :is(article, main, [role="main"]) {
+  max-width: 72ch !important;
+  margin-inline: auto !important;
+  overflow-wrap: anywhere !important;
+}
+html[data-baseera-view="focus"]
+  :is(article, main, [role="main"])
+  :is(img, video, [role="complementary"]) {
+  display: none !important;
+}
+html[data-baseera-reduced="true"] * {
+  animation: none !important;
+  transition: none !important;
+  scroll-behavior: auto !important;
+}
